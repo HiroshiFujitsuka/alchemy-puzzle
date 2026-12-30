@@ -137,7 +137,22 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# Claude Code personal settings (local only)
+# --- AI駆動開発（ローカル設定・一時ファイル） ---
 CLAUDE.local.md
-CLAUDE.local.md.meta
+**/CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+.claude/*.log
 
+# --- 未公開の企画・下書き・個人メモ ---
+docs/private/
+docs/drafts/
+*.local.md
+
+# --- シークレット・環境変数 ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret

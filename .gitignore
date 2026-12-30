@@ -137,49 +137,49 @@ crashlytics-build.properties
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# --- Unity 自動生成物（サブフォルダ配下のUnityプロジェクトにも適用） ---
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Uu]ser[Ss]ettings/
-[Mm]emoryCaptures/
-[Rr]ecordings/
-Assets/AssetStoreTools*
+# --- Unity 自動生成物（AlchemyPuzzle/ 配下のみ対象） ---
+/AlchemyPuzzle/[Ll]ibrary/
+/AlchemyPuzzle/[Tt]emp/
+/AlchemyPuzzle/[Oo]bj/
+/AlchemyPuzzle/[Bb]uild/
+/AlchemyPuzzle/[Bb]uilds/
+/AlchemyPuzzle/[Ll]ogs/
+/AlchemyPuzzle/[Uu]ser[Ss]ettings/
+/AlchemyPuzzle/[Mm]emoryCaptures/
+/AlchemyPuzzle/[Rr]ecordings/
+/AlchemyPuzzle/Assets/AssetStoreTools*
 
-# IDE / ビルド生成物
-.vs/
-.vscode/
-.idea/
-.gradle/
-ExportedObj/
-.consulo/
-*.csproj
-*.unityproj
-*.sln
-*.slnx
-*.suo
-*.tmp
-*.user
-*.userprefs
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
-*.pidb.meta
-*.pdb.meta
-*.mdb.meta
-sysinfo.txt
-*.apk
-*.aab
-*.unitypackage
-*.app
-crashlytics-build.properties
+# IDE / ビルド生成物（AlchemyPuzzle/ 配下）
+/AlchemyPuzzle/.vs/
+/AlchemyPuzzle/.vscode/
+/AlchemyPuzzle/.idea/
+/AlchemyPuzzle/.gradle/
+/AlchemyPuzzle/ExportedObj/
+/AlchemyPuzzle/.consulo/
+/AlchemyPuzzle/*.csproj
+/AlchemyPuzzle/*.unityproj
+/AlchemyPuzzle/*.sln
+/AlchemyPuzzle/*.slnx
+/AlchemyPuzzle/*.suo
+/AlchemyPuzzle/*.tmp
+/AlchemyPuzzle/*.user
+/AlchemyPuzzle/*.userprefs
+/AlchemyPuzzle/*.pidb
+/AlchemyPuzzle/*.booproj
+/AlchemyPuzzle/*.svd
+/AlchemyPuzzle/*.pdb
+/AlchemyPuzzle/*.mdb
+/AlchemyPuzzle/*.opendb
+/AlchemyPuzzle/*.VC.db
+/AlchemyPuzzle/*.pidb.meta
+/AlchemyPuzzle/*.pdb.meta
+/AlchemyPuzzle/*.mdb.meta
+/AlchemyPuzzle/sysinfo.txt
+/AlchemyPuzzle/*.apk
+/AlchemyPuzzle/*.aab
+/AlchemyPuzzle/*.unitypackage
+/AlchemyPuzzle/*.app
+/AlchemyPuzzle/crashlytics-build.properties
 
 # OS生成ファイル
 .DS_Store

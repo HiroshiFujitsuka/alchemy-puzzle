@@ -149,6 +149,42 @@ crashlytics-build.properties
 /AlchemyPuzzle/[Rr]ecordings/
 /AlchemyPuzzle/Assets/AssetStoreTools*
 
+# Addressables などの生成物（AlchemyPuzzle/ 配下）
+/AlchemyPuzzle/[Aa]ssets/Plugins/Editor/JetBrains*
+/AlchemyPuzzle/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/AlchemyPuzzle/*_BurstDebugInformation_DoNotShip/
+/AlchemyPuzzle/[Aa]ssets/**/*.blend1
+/AlchemyPuzzle/[Aa]ssets/**/*.blend1.meta
+/AlchemyPuzzle/[Aa]ssets/**/TDImportCache/
+/AlchemyPuzzle/[Aa]ssets/**/TDImportCache.meta
+/AlchemyPuzzle/[Aa]ssets/_Recovery/
+/AlchemyPuzzle/[Aa]ssets/_Recovery.meta
+/AlchemyPuzzle/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin
+/AlchemyPuzzle/[Aa]ssets/AddressableAssetsData/*/addressables_content_state.bin.meta
+/AlchemyPuzzle/[Aa]ssets/AddressableAssetsData/link.xml
+/AlchemyPuzzle/[Aa]ssets/AddressableAssetsData/link.xml.meta
+/AlchemyPuzzle/[Aa]ssets/Addressables_Temp/
+/AlchemyPuzzle/[Aa]ssets/Addressables_Temp.meta
+/AlchemyPuzzle/[Aa]ssets/StreamingAssets/aa/
+/AlchemyPuzzle/[Aa]ssets/StreamingAssets/aa.meta
+/AlchemyPuzzle/ServerData/
+/AlchemyPuzzle/[Aa]ssets/GeneratedLocalRepo/
+/AlchemyPuzzle/[Aa]ssets/GeneratedLocalRepo.meta
+/AlchemyPuzzle/[Aa]ssets/Plugins/Android/**/*.gradle.backup*
+/AlchemyPuzzle/[Aa]ssets/Plugins/Android/**/local.properties
+/AlchemyPuzzle/[Aa]ssets/Resources/PerformanceTestRunInfo.json
+/AlchemyPuzzle/[Aa]ssets/Resources/PerformanceTestRunInfo.json.meta
+/AlchemyPuzzle/[Aa]ssets/Resources/PerformanceTestRunSettings.json
+/AlchemyPuzzle/[Aa]ssets/Resources/PerformanceTestRunSettings.json.meta
+/AlchemyPuzzle/[Aa]ssets/InitTestScene*.unity
+/AlchemyPuzzle/[Aa]ssets/InitTestScene*.unity.meta
+/AlchemyPuzzle/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers/
+/AlchemyPuzzle/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+/AlchemyPuzzle/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/AlchemyPuzzle/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/AlchemyPuzzle/UIElementsSchema/
+/AlchemyPuzzle/[Aa]ssets/[Ss]ceneDependencyCache*
+
 # IDE / ビルド生成物（AlchemyPuzzle/ 配下）
 /AlchemyPuzzle/.vs/
 /AlchemyPuzzle/.vscode/

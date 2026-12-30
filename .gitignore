@@ -149,6 +149,43 @@ crashlytics-build.properties
 [Rr]ecordings/
 Assets/AssetStoreTools*
 
+# IDE / ビルド生成物
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
+
 # --- AI駆動開発（ローカル設定・一時ファイル） ---
 CLAUDE.local.md
 **/CLAUDE.local.md
